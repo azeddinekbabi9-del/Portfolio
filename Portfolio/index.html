@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Portfolio Azeddine Kbabi"
+    >
+
+    <title>Azeddine Kbabi | Portfolio</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- =========================
+         BACKGROUND
+    ========================== -->
+
+    <canvas id="backgroundCanvas"></canvas>
+
+    <div class="background-grid"></div>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <div class="background-glow glow-three"></div>
+
+    <div
+        class="mouse-light"
+        id="mouseLight"
+    ></div>
+
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header
+        class="header"
+        id="header"
+    >
+
+        <nav class="navbar container">
+
+
+            <!-- TEXT LOGO -->
+
+            <a
+                href="#home"
+                class="text-logo"
+            >
+
+                <span
+                    class="logo-changing"
+                    id="logoChanging"
+                >
+                    AZEDDINE
+                </span>
+
+            </a>
+
+
+            <!-- NAV LINKS -->
+
+            <div
+                class="nav-links"
+                id="navLinks"
+            >
+
+                <a
+                    href="#home"
+                    class="nav-link active"
+                >
+                    الرئيسية
+                </a>
+
+                <a
+                    href="#about"
+                    class="nav-link"
+                >
+                    نبذة عني
+                </a>
+
+                <a
+                    href="#skills"
+                    class="nav-link"
+                >
+                    المهارات
+                </a>
+
+                <a
+                    href="#contact"
+                    class="nav-link"
+                >
+                    التواصل
+                </a>
+
+            </div>
+
+
+            <!-- ACTIONS -->
+
+            <div class="nav-actions">
+
+                <a
+                    href="#contact"
+                    class="contact-nav-button"
+                >
+                    تواصل معي
+                </a>
+
+                <button
+                    class="menu-button"
+                    id="menuButton"
+                    aria-label="فتح القائمة"
+                >
+
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- =========================
+             HERO
+        ========================== -->
+
+        <section
+            class="hero"
+            id="home"
+        >
+
+            <div class="container hero-grid">
+
+
+                <!-- HERO CONTENT -->
+
+                <div class="hero-content reveal">
+
+
+                    <div class="availability">
+
+                        <span class="availability-dot"></span>
+
+                        <span>
+                            متاح لفرص ومشاريع جديدة
+                        </span>
+
+                    </div>
+
+
+                    <p class="mini-title">
+                        مرحبًا، أنا
+                    </p>
+
+
+                    <h1 class="hero-title">
+
+                        <span>
+                            AZEDDINE
+                        </span>
+
+                        <span class="hero-last-name">
+                            KBABI<b>.</b>
+                        </span>
+
+                    </h1>
+
+
+                    <div class="profession">
+
+                        <span class="profession-line"></span>
+
+                        <span>
+                            التجارة الإلكترونية · التصميم · المونتاج · الذكاء الاصطناعي
+                        </span>
+
+                    </div>
+
+
+                    <p class="hero-description">
+
+                        أعمل في مجال التجارة الإلكترونية، ولدي خبرة في
+                        التصميم والمونتاج. أستخدم أدوات الذكاء الاصطناعي
+                        في أعمالي الإبداعية، وأسعى باستمرار إلى تطوير
+                        مهاراتي الرقمية وتعلّم تقنيات جديدة.
+
+                    </p>
+
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="#about"
+                            class="primary-button"
+                        >
+
+                            <span>
+                                تعرّف عليّ
+                            </span>
+
+                            <span class="button-arrow">
+                                ↗
+                            </span>
+
+                        </a>
+
+
+                        <a
+                            href="#contact"
+                            class="secondary-button"
+                        >
+                            تواصل معي
+                        </a>
+
+                    </div>
+
+
+                    <div class="hero-social">
+
+                        <span>
+                            تواصل معي عبر
+                        </span>
+
+                        <span class="social-line"></span>
+
+
+                        <a
+                            href="https://www.instagram.com/a.zeedine.2/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Instagram
+                        </a>
+
+
+                        <a
+                            href="https://wa.me/212782901677"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            WhatsApp
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- HERO PHOTO -->
+
+                <div class="hero-visual reveal">
+
+                    <div
+                        class="photo-wrapper"
+                        id="photoWrapper"
+                    >
+
+                        <div class="photo-border"></div>
+
+                        <div class="photo">
+
+                            <img
+                                src="assets/azeddine.jpg"
+                                alt="Azeddine Kbabi"
+                            >
+
+                            <div class="photo-overlay"></div>
+
+                        </div>
+
+
+                        <!-- FLOATING CARD 1 -->
+
+                        <div class="floating-card card-one">
+
+                            <span class="floating-symbol">
+                                ✦
+                            </span>
+
+                            <div>
+
+                                <small>
+                                    مجالي
+                                </small>
+
+                                <strong>
+                                    E-commerce
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- FLOATING CARD 2 -->
+
+                        <div class="floating-card card-two">
+
+                            <span class="ai-icon">
+                                AI
+                            </span>
+
+                            <div>
+
+                                <small>
+                                    أستخدم
+                                </small>
+
+                                <strong>
+                                    Artificial Intelligence
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ABOUT
+        ========================== -->
+
+        <section
+            class="section about-section"
+            id="about"
+        >
+
+            <div class="container">
+
+
+                <div class="section-heading reveal">
+
+                    <span class="section-number">
+                        01
+                    </span>
+
+                    <div>
+
+                        <p class="mini-title">
+                            نبذة عني
+                        </p>
+
+                        <h2>
+                            من أنا؟
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-grid">
+
+
+                    <div class="about-main reveal">
+
+                        <p>
+                            أنا عز الدين كبابي، شغوف بالتجارة
+                            الإلكترونية والإبداع الرقمي
+                            والتقنيات الحديثة.
+                        </p>
+
+                    </div>
+
+
+                    <div class="about-text reveal">
+
+                        <p>
+                            لدي خبرة في التصميم والمونتاج،
+                            وأسعى باستمرار إلى اكتشاف أدوات
+                            جديدة تساعدني على تطوير جودة عملي.
+                        </p>
+
+                        <p>
+                            كما أستخدم الذكاء الاصطناعي لإنشاء
+                            الصور والفيديوهات البسيطة، وتطوير
+                            الأفكار ومساعدتي في بناء المشاريع الرقمية.
+                        </p>
+
+                        <p>
+                            هدفي هو مواصلة تطوير مهاراتي والجمع
+                            بين التجارة والإبداع والتقنية في
+                            مشاريع رقمية احترافية.
+                        </p>
+
+
+                        <a
+                            href="#skills"
+                            class="text-link"
+                        >
+
+                            <span>
+                                اكتشف مهاراتي
+                            </span>
+
+                            <span>
+                                ←
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SKILLS
+        ========================== -->
+
+        <section
+            class="section skills-section"
+            id="skills"
+        >
+
+            <div class="container">
+
+
+                <div class="section-heading reveal">
+
+                    <span class="section-number">
+                        02
+                    </span>
+
+                    <div>
+
+                        <p class="mini-title">
+                            مهاراتي
+                        </p>
+
+                        <h2>
+                            ما الذي أستطيع القيام به؟
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="skills-grid">
+
+
+                    <!-- ECOMMERCE -->
+
+                    <article class="skill-card reveal">
+
+                        <div class="skill-top">
+
+                            <span class="skill-number">
+                                01
+                            </span>
+
+                            <span class="skill-icon">
+                                $
+                            </span>
+
+                        </div>
+
+
+                        <div class="skill-content">
+
+                            <h3>
+                                التجارة الإلكترونية
+                            </h3>
+
+                            <p>
+                                العمل على المنتجات والمتاجر
+                                الإلكترونية والمحتوى الإعلاني
+                                ومختلف جوانب التجارة الرقمية.
+                            </p>
+
+                        </div>
+
+
+                        <div class="skill-footer">
+
+                            <span>
+                                E-COMMERCE
+                            </span>
+
+                            <span>
+                                ↗
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- DESIGN -->
+
+                    <article class="skill-card reveal">
+
+                        <div class="skill-top">
+
+                            <span class="skill-number">
+                                02
+                            </span>
+
+                            <span class="skill-icon">
+                                ◇
+                            </span>
+
+                        </div>
+
+
+                        <div class="skill-content">
+
+                            <h3>
+                                التصميم
+                            </h3>
+
+                            <p>
+                                إنشاء التصاميم الإعلانية
+                                والمحتوى البصري الاحترافي
+                                المناسب للمنصات الرقمية.
+                            </p>
+
+                        </div>
+
+
+                        <div class="skill-footer">
+
+                            <span>
+                                DESIGN
+                            </span>
+
+                            <span>
+                                ↗
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- EDITING -->
+
+                    <article class="skill-card reveal">
+
+                        <div class="skill-top">
+
+                            <span class="skill-number">
+                                03
+                            </span>
+
+                            <span class="skill-icon">
+                                ▶
+                            </span>
+
+                        </div>
+
+
+                        <div class="skill-content">
+
+                            <h3>
+                                المونتاج والتحرير
+                            </h3>
+
+                            <p>
+                                تحرير الصور والفيديوهات
+                                وإعداد المحتوى البصري المناسب
+                                لمنصات التواصل الاجتماعي.
+                            </p>
+
+                        </div>
+
+
+                        <div class="skill-footer">
+
+                            <span>
+                                EDITING
+                            </span>
+
+                            <span>
+                                ↗
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- AI -->
+
+                    <article class="skill-card reveal">
+
+                        <div class="skill-top">
+
+                            <span class="skill-number">
+                                04
+                            </span>
+
+                            <span class="skill-icon">
+                                AI
+                            </span>
+
+                        </div>
+
+
+                        <div class="skill-content">
+
+                            <h3>
+                                الذكاء الاصطناعي
+                            </h3>
+
+                            <p>
+                                استخدام أدوات الذكاء الاصطناعي
+                                لإنشاء الصور والفيديوهات البسيطة
+                                وتطوير الأفكار الإبداعية.
+                            </p>
+
+                        </div>
+
+
+                        <div class="skill-footer">
+
+                            <span>
+                                ARTIFICIAL INTELLIGENCE
+                            </span>
+
+                            <span>
+                                ↗
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- AI DEVELOPMENT -->
+
+                    <article class="skill-card development-card reveal">
+
+                        <div class="skill-top">
+
+                            <span class="skill-number">
+                                05
+                            </span>
+
+                            <span class="skill-icon">
+                                &lt;/&gt;
+                            </span>
+
+                        </div>
+
+
+                        <div class="skill-content">
+
+                            <h3>
+                                التطوير بمساعدة الذكاء الاصطناعي
+                            </h3>
+
+                            <p>
+                                إنشاء المواقع والمشاريع الرقمية
+                                بمساعدة أدوات البرمجة بالذكاء
+                                الاصطناعي، مع تطوير معرفتي
+                                بالبرمجة باستمرار.
+                            </p>
+
+                        </div>
+
+
+                        <div class="skill-footer">
+
+                            <span>
+                                DEVELOPMENT
+                            </span>
+
+                            <span>
+                                ↗
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             MARQUEE
+        ========================== -->
+
+        <section class="marquee-section">
+
+            <div class="marquee">
+
+                <div class="marquee-track">
+
+                    <span>
+                        E-COMMERCE ✦ DESIGN ✦ EDITING ✦ AI ✦ DEVELOPMENT ✦
+                    </span>
+
+                    <span>
+                        E-COMMERCE ✦ DESIGN ✦ EDITING ✦ AI ✦ DEVELOPMENT ✦
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTACT
+        ========================== -->
+
+        <section
+            class="section contact-section"
+            id="contact"
+        >
+
+            <div class="container">
+
+
+                <div class="contact-heading reveal">
+
+                    <p class="mini-title">
+                        تواصل معي
+                    </p>
+
+
+                    <h2>
+
+                        <span class="contact-white">
+                            لنصنع معًا
+                        </span>
+
+                        <span class="contact-red">
+                            شيئًا مميزًا.
+                        </span>
+
+                    </h2>
+
+
+                    <p class="contact-description">
+                        لديك فكرة أو مشروع أو فرصة عمل؟
+                        يسعدني أن أتواصل معك.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+
+                    <!-- INSTAGRAM -->
+
+                    <a
+                        href="https://www.instagram.com/a.zeedine.2/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-card reveal"
+                    >
+
+                        <div class="contact-card-top">
+
+                            <span>
+                                INSTAGRAM
+                            </span>
+
+                            <span class="contact-arrow">
+                                ↗
+                            </span>
+
+                        </div>
+
+
+                        <div class="contact-card-bottom">
+
+                            <small>
+                                تابعني أو راسلني عبر إنستغرام
+                            </small>
+
+                            <strong>
+                                @a.zeedine.2
+                            </strong>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- WHATSAPP -->
+
+                    <a
+                        href="https://wa.me/212782901677"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-card reveal"
+                    >
+
+                        <div class="contact-card-top">
+
+                            <span>
+                                WHATSAPP
+                            </span>
+
+                            <span class="contact-arrow">
+                                ↗
+                            </span>
+
+                        </div>
+
+
+                        <div class="contact-card-bottom">
+
+                            <small>
+                                تواصل معي مباشرة عبر واتساب
+                            </small>
+
+                            <strong>
+                                0782901677
+                            </strong>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+
+                <!-- FOOTER -->
+
+                <footer>
+
+                    <p>
+                        ©
+                        <span id="year"></span>
+                        AZEDDINE KBABI
+                    </p>
+
+
+                    <a
+                        href="#home"
+                        class="back-top"
+                    >
+
+                        العودة للأعلى
+
+                        <span>
+                            ↑
+                        </span>
+
+                    </a>
+
+                </footer>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
